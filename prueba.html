@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Productos</title>
+    <link rel="stylesheet" href="ccs.css">
+</head>
+<body>
+    <header>
+        <img src="https://yt3.googleusercontent.com/Hj9YTS_3Ds22WBaWSaS7MYn4Iq7eYvFrUWpbre2wF2guSslODHNfluoNjTtPkKtIGAwzv-wUjA=s900-c-k-c0x00ffffff-no-rj" alt="Logo" class="logo">
+        <h1>Tienda de Productos MOMO MANIA</h1>
+    </header>
+    <div class="buscador-container">
+        <div class="buscador-wrapper">
+            <input type="text" id="buscador" placeholder="Buscar productos..." class="buscador">
+            <span class="lupa">🔍</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="productos" id="productos"></div>
+        <div class="carrito">
+            <h2><span class="carrito-icono">🛒</span> Carrito de compras</h2>
+            <ul class="carrito-lista" id="carrito-lista"></ul>
+            <div class="total" id="total"></div>
+            <button onclick="limpiarCarrito()" class="btn-limpiar">🗑️ Limpiar Carrito</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
+
